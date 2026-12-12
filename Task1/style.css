@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    background-color: red;
+    padding: 1.5rem; 
+}
+
+h1{
+    color: white;
+}
+
+.right button{
+    font-size: 1rem;
+    margin-left: 1rem;
+    color: white;
+    background-color: red;
+    border: none;
+    padding-top: 5px;
+    cursor: pointer;
+    
+}
+
+.search{
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0rem;
+    background-color: rgb(185, 177, 177);
+}
+
+.searching{
+    width: 400px;
+    max-width: 60%;
+    font-size: 1rem;
+    padding: 0.5rem;
+}
+.search button{
+    margin-left: .5rem;
+    font-size: 1.5rem;
+    background-color: red;
+    padding: .5rem;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(./mover.jpg); 
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    
+}
+.hero h2{
+    color: white;
+    font-size: 2rem;
+    background-color: black;
+}
+
+.hero button{
+    background-color: red;
+    color: white;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: .5rem;
+}
+
+.mover{
+    text-align: center;
+    font-size: 2rem;
+}
+
+.images{
+    height: 400px;
+}
+
+.movie{
+    margin-top: 1rem;
+    display: flex;
+    overflow-x: scroll;
+}
+.card{
+    border: 0.5rem solid rgb(206, 198, 198);
+    border-radius: 8px;
+    background-color:rgb(206, 198, 198) ;
+    text-align: center;
+    margin-left: 1rem;
+}
+
+.card h3{
+    font-size: 2rem;
+}
+.bot{
+    text-align: center ;
+    margin-top: 2rem;
+}
+
+.bot img{
+    max-width: 80%;
+    border-radius: 10px;
+}
+
+@media(max-width:650px)
+{
+    .logo{
+        flex-direction: column;
+        align-items: center;
+    }
+    .right{
+        display: flex;
+        flex-direction: column;
+        padding-top: 1rem;
+    }
+    .movie{
+        flex-direction: column;
+        margin: 1.5rem;
+        gap: .5rem;
+        border-radius: 8px;
+    }
+}
